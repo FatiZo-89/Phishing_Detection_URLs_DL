@@ -7,16 +7,13 @@ Character-level **LSTM** and **BiLSTM** classifiers that tell phishing URLs from
 ![Streamlit](https://img.shields.io/badge/Streamlit-app-FF4B4B?logo=streamlit&logoColor=white)
 ![Notebook](https://img.shields.io/badge/Google%20Colab-notebook-F9AB00?logo=googlecolab&logoColor=white)
 
-Built during my internship at the Digital & AI pole of the Cité des Métiers et des Compétences (CMC) Casablanca-Settat (OFPPT).
-
+Built during my internship at 3D Smart Factory .
 ## Overview
 
 A phishing URL is often recognisable from its raw characters alone: odd separators, long random strings, lookalike domains. Instead of hand-crafting features, this project feeds the **URL string itself** to recurrent networks, one character at a time, and compares two architectures:
 
 - **LSTM**, used as the baseline
 - **BiLSTM**, which reads each URL in both directions
-
-A DistilBERT (Transformer) model is planned as a third point of comparison.
 
 ## Pipeline
 
@@ -79,15 +76,13 @@ streamlit run app.py
 
 The app expects `bilstm_phishing_model.keras`, `tokenizer.pkl` and `max_length.pkl` in the working directory.
 
-<!-- Add a screenshot: ![App screenshot](assets/app-screenshot.png) -->
-
 ## Getting started
 
 **Local**
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/FatiZo-89/Phishing_Detection_URLs_DL.git
+cd Phishing_Detection_URLs_DL
 pip install -r requirements.txt
 streamlit run app.py
 ```
@@ -124,11 +119,11 @@ streamlit run app.py
 
 - [ ] Validate both models on an independent, more realistic phishing dataset
 - [ ] Retrain LSTM and BiLSTM with identical hyperparameters
-- [ ] Fine-tune DistilBERT and add it to the comparison
 - [ ] Add a screenshot of the app and deploy it beyond Colab
 
 ## Author
 
-**Fatima Zahra**: AI and data analytics. DTS in Artificial Intelligence (Assistant Data Analyst), CMC Casablanca-Settat (OFPPT).
+**Fatima Zahra ESSAIDI**: Data Science / AI student (Licence Acturial Science and Artificial Intelligence)
 
-[LinkedIn](https://www.linkedin.com/in/your-profile) · [Email](mailto:your.email@example.com)
+Linkedin : www.linkedin.com/in/fatima-zahra-essaidi-1750b2339
+Email : fatimazahraessaidi8@gmail.com
